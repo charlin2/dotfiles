@@ -2,6 +2,8 @@
 -- The plugin only provides the server + send/diff commands, no in-editor terminal.
 return {
   "coder/claudecode.nvim",
+  -- the extra only loads on keypress; load at startup so the server is up for /ide
+  lazy = false,
   opts = {
     terminal = { provider = "none" },
   },

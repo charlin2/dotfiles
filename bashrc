@@ -14,7 +14,9 @@ alias gs='git status'
 
 alias k='kubectl'
 
-# eval "$(starship init bash)"
+alias claude='claude --dangerously-skip-permissions'
+
+eval "$(starship init bash)"
 
 # if [[ $- == *i* && -z "$NVIM" && -z "$VIM_TERMINAL" ]]; then
 #   fastfetch
@@ -25,3 +27,5 @@ export SDKMAN_DIR="$HOME/.sdkman"
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
 export PATH="$HOME/go/bin:$PATH"
+
+source "${HOME}/.ghcup/env"
